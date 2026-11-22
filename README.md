@@ -26,7 +26,7 @@ I work mainly with Rust, Go, C (esp. eBPF), TypeScript, and Python, and I focus 
 ### Open Defender
 Open Defender is my flagship open-source project: a complex cybersecurity tool for monitoring and security auditing of Linux servers.
 
-- GitHub: https://github.com/fridalif/open-defender
+- GitHub: https://github.com/open-defender/open-defender
 - Focus: Linux security visibility, monitoring, and auditing
 - Status: actively developed and maintained
 
