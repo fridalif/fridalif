@@ -34,7 +34,7 @@ Open Defender is my flagship open-source project: a complex cybersecurity tool f
 
 I also run a startup focused on lightweight security and defense tooling:
 
-- Website: https://light-defender.ru/
+- Website: https://light-defender.ru/en/
 
 ## 📦 Notable repositories
 
@@ -53,10 +53,5 @@ I believe strong software should be:
 ## 🌐 Connect
 
 - GitHub: https://github.com/fridalif
-- Startup: https://light-defender.ru/
-
-```bash
-printf "Building security tools for real-world systems.\n"
-```
-
-![Profile views](https://komarev.com/ghpvc/?username=fridalif&color=brightgreen)
+- Startup: https://light-defender.ru/en/
+- Telegram: @ld_mgr
